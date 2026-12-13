@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import Link from 'next/link';
 import { redirect } from 'next/navigation';
 
 import { SignInForm } from '@/components/sign-in-form';
@@ -52,6 +53,13 @@ export default async function SignInPage({
       </div>
 
       <SignInForm nextPath={nextPath} demoMode={process.env.NEXT_PUBLIC_DEMO_MODE !== 'false'} />
+
+      <Link
+        href="/faq"
+        className="mt-6 text-sm font-medium text-[var(--accent-solid)] hover:underline"
+      >
+        How permissions and approvals work →
+      </Link>
 
       <p className="text-2xs mt-10 max-w-sm text-center leading-relaxed text-[var(--text-tertiary)]">
         Nexora Telecom is a fictional company created for this portfolio project. All customers,

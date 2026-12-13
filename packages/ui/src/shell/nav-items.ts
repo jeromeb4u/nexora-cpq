@@ -1,4 +1,12 @@
-import { Activity, Boxes, Building2, CheckSquare, FileText, LayoutDashboard } from 'lucide-react';
+import {
+  Activity,
+  Boxes,
+  Building2,
+  CheckSquare,
+  CircleHelp,
+  FileText,
+  LayoutDashboard,
+} from 'lucide-react';
 
 import type { NavItem } from './types';
 
@@ -20,6 +28,7 @@ const ZONE_OF_ROUTE = {
   '/dashboard': 'platform',
   '/customers': 'platform',
   '/activity': 'platform',
+  '/faq': 'platform',
   '/quotes': 'cpq',
   '/products': 'cpq',
   '/approvals': 'cpq',
@@ -46,6 +55,7 @@ const NAV_DEFINITIONS: readonly NavDefinition[] = [
     requiresPermission: 'approval:read:queue',
   },
   { label: 'Activity', href: '/activity', icon: Activity },
+  { label: 'How it works', href: '/faq', icon: CircleHelp },
 ];
 
 export interface BuildNavOptions {

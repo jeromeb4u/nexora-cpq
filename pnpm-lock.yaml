@@ -290,6 +290,9 @@ importers:
       '@nexora/auth':
         specifier: workspace:*
         version: link:../../packages/auth
+      '@nexora/cpq-engine':
+        specifier: workspace:*
+        version: link:../../packages/cpq-engine
       '@nexora/db':
         specifier: workspace:*
         version: link:../../packages/db
